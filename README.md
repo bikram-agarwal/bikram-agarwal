@@ -6,7 +6,7 @@
   <a href="https://bikram-agarwal.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_portfolio_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_portfolio_light.webp" /><img src="assets/pill_portfolio_dark.webp" alt="Portfolio" height="38" /></picture></a> <a href="https://play.google.com/store/apps/dev?id=5525405459681818856"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_play_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_play_light.webp" /><img src="assets/pill_play_dark.webp" alt="Google Play" height="38" /></picture></a> <a href="https://apps.microsoft.com/detail/9PK6BRH68XWD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_msstore_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_msstore_light.webp" /><img src="assets/pill_msstore_dark.webp" alt="Microsoft Store" height="38" /></picture></a> <a href="https://www.linkedin.com/in/bikramagarwal/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_linkedin_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_linkedin_light.webp" /><img src="assets/pill_linkedin_dark.webp" alt="LinkedIn" height="38" /></picture></a>
 </p>
 
-> **How I Build** — Powerful features shouldn't require cluttered UI or endless setup. So I build interfaces that pair deep functionality with vibrant, modern design that feels as good as it works. Clear states, reversible actions, useful automation, and customization that adapts to user preferences.
+**How I Build** — Powerful features shouldn't require cluttered UI or endless setup. So I build interfaces that pair deep functionality with vibrant, modern design that feels as good as it works. Clear states, reversible actions, useful automation, and customization that adapts to user preferences.
 
 <br />
 
@@ -16,7 +16,7 @@
 
 Turn messy Android storage into a rule-driven library. Create rules for downloads, screenshots, documents, videos, music, or any folder you choose. Filter by extension, name patterns, size, age, and subfolders, then run manually or on a schedule.
 
-<sub>Kotlin · Jetpack Compose · Google Play · F-Droid · GitHub</sub>
+<sub>Kotlin · Jetpack Compose · <a href="https://play.google.com/store/apps/details?id=dev.bikram.filepipe">Google Play</a> · <a href="https://f-droid.org/packages/dev.bikram.filepipe.gh">F-Droid</a> · <a href="https://github.com/bikram-agarwal/FilePipe/releases/latest">GitHub</a></sub>
 
 <br />
 
@@ -24,7 +24,7 @@ Turn messy Android storage into a rule-driven library. Create rules for download
 
 Get updates — for both Play-Store and non-Play-Store apps — straight from the source. You can track releases from GitHub, GitLab, F-Droid, APKMirror, APKPure, and more, giving you full control over how updates are discovered, downloaded, and installed.
 
-<sub>Flutter · Dart · F-Droid · GitHub</sub>
+<sub>Flutter · Dart · <a href="https://f-droid.org/packages/dev.bikram.obtainx">F-Droid</a> · <a href="https://github.com/bikram-agarwal/ObtainX/releases/latest">GitHub</a></sub>
 
 <br />
 
@@ -32,7 +32,7 @@ Get updates — for both Play-Store and non-Play-Store apps — straight from th
 
 Notes, tasks, and reminders for Android, built around persistent notifications that stay visible until they are truly done.
 
-<sub>Kotlin · Jetpack Compose · Google Play · F-Droid · GitHub</sub>
+<sub>Kotlin · Jetpack Compose · <a href="https://play.google.com/store/apps/details?id=dev.bikram.remember">Google Play</a> · <a href="https://f-droid.org/packages/dev.bikram.remember.gh">F-Droid</a> · <a href="https://github.com/bikram-agarwal/Remember/releases/latest">GitHub</a></sub>
 
 <br />
 
@@ -40,7 +40,7 @@ Notes, tasks, and reminders for Android, built around persistent notifications t
 
 Fast, lightweight, tag-first local media organizer for Windows. Batch-tag, rate, and manage thousands of photos and videos with metadata written directly into your files, not locked inside the app.
 
-<sub>C# · .NET · WinUI 3 · Microsoft Store · GitHub</sub>
+<sub>C# · .NET · WinUI 3 · <a href="https://apps.microsoft.com/detail/9PK6BRH68XWD">Microsoft Store</a> · <a href="https://github.com/bikram-agarwal/TagShelf/releases/latest">GitHub</a></sub>
 
 <br />
 
@@ -50,7 +50,9 @@ Fast, lightweight, tag-first local media organizer for Windows. Batch-tag, rate,
   <a href="https://youtu.be/B59glf2bweo?t=468"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/press_htm_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/press_htm_light.webp" /><img src="assets/press_htm_dark.webp" alt="ObtainX — Featured by HowToMen: Best Android Apps — May 2026!" width="425" /></picture></a> <a href="https://youtu.be/9q1yhqX2DD4?t=543"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/press_sb_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/press_sb_light.webp" /><img src="assets/press_sb_dark.webp" alt="FilePipe — Featured by Sam Beckman: Best Android Apps of 2026!" width="425" /></picture></a>
 </p>
 
-> *“FilePipe is the most straightforward automation app I've used.”*
+<p align="center">
+  <em>“FilePipe is the most straightforward automation app I've used.”</em>
+</p>
 
 <p align="center">
   <a href="https://www.androidpolice.com/i-automated-my-android-file-mess-with-filepipe-now-cleanup-takes-minutes/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_ap_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_ap_light.webp" /><img src="assets/pill_ap_dark.webp" alt="Android Police — Read review" height="38" /></picture></a>
