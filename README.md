@@ -3,53 +3,79 @@
 </p>
 
 <p align="center">
-  <a href="https://bikram-agarwal.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_portfolio_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_portfolio_light.webp" /><img src="assets/pill_portfolio_dark.webp" alt="Portfolio" height="40" /></picture></a>&nbsp;&nbsp;<a href="https://play.google.com/store/apps/dev?id=5525405459681818856"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_play_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_play_light.webp" /><img src="assets/pill_play_dark.webp" alt="Google Play" height="40" /></picture></a>&nbsp;&nbsp;<a href="https://apps.microsoft.com/detail/9PK6BRH68XWD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_msstore_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_msstore_light.webp" /><img src="assets/pill_msstore_dark.webp" alt="Microsoft Store" height="40" /></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/bikramagarwal/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_linkedin_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_linkedin_light.webp" /><img src="assets/pill_linkedin_dark.webp" alt="LinkedIn" height="40" /></picture></a>
+  <a href="https://bikram-agarwal.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_portfolio_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_portfolio_light.webp" /><img src="assets/pill_portfolio_dark.webp" alt="Portfolio" height="38" /></picture></a> <a href="https://play.google.com/store/apps/dev?id=5525405459681818856"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_play_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_play_light.webp" /><img src="assets/pill_play_dark.webp" alt="Google Play" height="38" /></picture></a> <a href="https://apps.microsoft.com/detail/9PK6BRH68XWD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_msstore_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_msstore_light.webp" /><img src="assets/pill_msstore_dark.webp" alt="Microsoft Store" height="38" /></picture></a> <a href="https://www.linkedin.com/in/bikramagarwal/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_linkedin_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_linkedin_light.webp" /><img src="assets/pill_linkedin_dark.webp" alt="LinkedIn" height="38" /></picture></a>
 </p>
+
+> **How I Build** — Powerful features shouldn't require cluttered UI or endless setup. So I build interfaces that pair deep functionality with vibrant, modern design that feels as good as it works. Clear states, reversible actions, useful automation, and customization that adapts to user preferences.
 
 <br />
 
 ### Apps
 
-<p align="center">
-  <a href="https://github.com/bikram-agarwal/FilePipe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_filepipe_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_filepipe_light.webp" /><img src="assets/card_filepipe_dark.webp" alt="FilePipe — Rule-driven Android file organizer" width="100%" /></picture></a>
-</p>
+<a href="https://github.com/bikram-agarwal/FilePipe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_filepipe_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_filepipe_light.webp" /><img src="assets/card_filepipe_dark.webp" alt="FilePipe" width="100%" /></picture></a>
 
-<p align="center">
-  <a href="https://github.com/bikram-agarwal/ObtainX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_obtainx_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_obtainx_light.webp" /><img src="assets/card_obtainx_dark.webp" alt="ObtainX — App updates straight from the source" width="100%" /></picture></a>
-</p>
+Turn messy Android storage into a rule-driven library. Create rules for downloads, screenshots, documents, videos, music, or any folder you choose. Filter by extension, name patterns, size, age, and subfolders, then run manually or on a schedule.
 
-<p align="center">
-  <a href="https://github.com/bikram-agarwal/Remember"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_remember_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_remember_light.webp" /><img src="assets/card_remember_dark.webp" alt="Remember — Notes, tasks, and persistent reminders" width="100%" /></picture></a>
-</p>
+<sub>Kotlin · Jetpack Compose · Google Play · F-Droid · GitHub</sub>
 
-<p align="center">
-  <a href="https://github.com/bikram-agarwal/TagShelf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_tagshelf_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_tagshelf_light.webp" /><img src="assets/card_tagshelf_dark.webp" alt="TagShelf — Tag-first local media organizer for Windows 11" width="100%" /></picture></a>
-</p>
+<br />
+
+<a href="https://github.com/bikram-agarwal/ObtainX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_obtainx_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_obtainx_light.webp" /><img src="assets/card_obtainx_dark.webp" alt="ObtainX" width="100%" /></picture></a>
+
+Get updates — for both Play-Store and non-Play-Store apps — straight from the source. You can track releases from GitHub, GitLab, F-Droid, APKMirror, APKPure, and more, giving you full control over how updates are discovered, downloaded, and installed.
+
+<sub>Flutter · Dart · F-Droid · GitHub</sub>
+
+<br />
+
+<a href="https://github.com/bikram-agarwal/Remember"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_remember_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_remember_light.webp" /><img src="assets/card_remember_dark.webp" alt="Remember" width="100%" /></picture></a>
+
+Notes, tasks, and reminders for Android, built around persistent notifications that stay visible until they are truly done.
+
+<sub>Kotlin · Jetpack Compose · Google Play · F-Droid · GitHub</sub>
+
+<br />
+
+<a href="https://github.com/bikram-agarwal/TagShelf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_tagshelf_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_tagshelf_light.webp" /><img src="assets/card_tagshelf_dark.webp" alt="TagShelf" width="100%" /></picture></a>
+
+Fast, lightweight, tag-first local media organizer for Windows. Batch-tag, rate, and manage thousands of photos and videos with metadata written directly into your files, not locked inside the app.
+
+<sub>C# · .NET · WinUI 3 · Microsoft Store · GitHub</sub>
 
 <br />
 
 ### Featured & Recognized
 
 <p align="center">
-  <a href="https://youtu.be/9q1yhqX2DD4?t=543"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/press_sb_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/press_sb_light.webp" /><img src="assets/press_sb_dark.webp" alt="FilePipe featured by Sam Beckman — The Best Android Apps of 2026" width="49%" /></picture></a>&nbsp;<a href="https://youtu.be/B59glf2bweo?t=468"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/press_htm_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/press_htm_light.webp" /><img src="assets/press_htm_dark.webp" alt="ObtainX featured by HowToMen — Top 15 Best Android Apps May 2026" width="49%" /></picture></a>
-  <br />
-  <a href="https://www.androidpolice.com/i-automated-my-android-file-mess-with-filepipe-now-cleanup-takes-minutes/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/press_ap_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/press_ap_light.webp" /><img src="assets/press_ap_dark.webp" alt="Android Police — FilePipe is the most straightforward automation app I've used." width="98.6%" /></picture></a>
+  <a href="https://youtu.be/B59glf2bweo?t=468"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/press_htm_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/press_htm_light.webp" /><img src="assets/press_htm_dark.webp" alt="ObtainX — Featured by HowToMen: Best Android Apps — May 2026!" width="425" /></picture></a> <a href="https://youtu.be/9q1yhqX2DD4?t=543"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/press_sb_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/press_sb_light.webp" /><img src="assets/press_sb_dark.webp" alt="FilePipe — Featured by Sam Beckman: Best Android Apps of 2026!" width="425" /></picture></a>
+</p>
+
+> *“FilePipe is the most straightforward automation app I've used.”*
+
+<p align="center">
+  <a href="https://www.androidpolice.com/i-automated-my-android-file-mess-with-filepipe-now-cleanup-takes-minutes/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_ap_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/pill_ap_light.webp" /><img src="assets/pill_ap_dark.webp" alt="Android Police — Read review" height="38" /></picture></a>
 </p>
 
 <br />
 
 ### More
 
-<p align="center">
-  <a href="https://github.com/bikram-agarwal/AWWsome-Toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_awwsome_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_awwsome_light.webp" /><img src="assets/card_awwsome_dark.webp" alt="AWWsome Toolkit" width="100%" /></picture></a>
-</p>
+<a href="https://github.com/bikram-agarwal/AWWsome-Toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_awwsome_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_awwsome_light.webp" /><img src="assets/card_awwsome_dark.webp" alt="AWWsome Toolkit" width="100%" /></picture></a>
+
+A collection of small, platform-specific tools and guides for Android, Windows, and the web — built for tasks that benefit from repeatable automation and written to be understood before they're run.
+
+<br />
+
+<a href="https://bikram-agarwal.github.io/archive/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_archive_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_archive_light.webp" /><img src="assets/card_archive_dark.webp" alt="Customization era archive" width="100%" /></picture></a>
+
+A look back at my early Android and graphic design work. Before the era of Material You and AI automation, I spent years deep in the Android modding scene — focused on making Android look and feel truly personal and helping users turn their phones into something unique.
 
 <p align="center">
-  <a href="https://bikram-agarwal.github.io/archive/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_archive_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/card_archive_light.webp" /><img src="assets/card_archive_dark.webp" alt="Customization era archive" width="100%" /></picture></a>
+  <a href="https://bikram-agarwal.github.io/archive/"><img src="assets/archive_mosaic.webp" alt="Android customization era icons and widgets mosaic" width="440" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/stack_light.webp" /><img src="assets/stack_dark.webp" alt="Kotlin, Jetpack Compose, Material 3, Flutter, Dart, C#, .NET, WinUI 3, SQLite, PowerShell" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip_kotlin_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/chip_kotlin_light.webp" /><img src="assets/chip_kotlin_dark.webp" alt="Kotlin" height="28" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip_compose_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/chip_compose_light.webp" /><img src="assets/chip_compose_dark.webp" alt="Jetpack Compose" height="28" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip_m3_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/chip_m3_light.webp" /><img src="assets/chip_m3_dark.webp" alt="Material 3" height="28" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip_flutter_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/chip_flutter_light.webp" /><img src="assets/chip_flutter_dark.webp" alt="Flutter" height="28" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip_dart_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/chip_dart_light.webp" /><img src="assets/chip_dart_dark.webp" alt="Dart" height="28" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip_csharp_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/chip_csharp_light.webp" /><img src="assets/chip_csharp_dark.webp" alt="C#" height="28" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip_dotnet_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/chip_dotnet_light.webp" /><img src="assets/chip_dotnet_dark.webp" alt=".NET" height="28" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip_winui_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/chip_winui_light.webp" /><img src="assets/chip_winui_dark.webp" alt="WinUI 3" height="28" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip_sqlite_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/chip_sqlite_light.webp" /><img src="assets/chip_sqlite_dark.webp" alt="SQLite" height="28" /></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip_powershell_dark.webp" /><source media="(prefers-color-scheme: light)" srcset="assets/chip_powershell_light.webp" /><img src="assets/chip_powershell_dark.webp" alt="PowerShell" height="28" /></picture>
 </p>
